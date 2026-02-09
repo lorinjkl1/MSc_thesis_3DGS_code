@@ -1,0 +1,1 @@
+anaconda_path='/home/lorin/anaconda3/envs/onthefly_nvs/lib/python3.12/site-packages'
